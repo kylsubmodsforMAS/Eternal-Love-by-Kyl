@@ -6,7 +6,7 @@ Welcome to Eternal Love!
 Eternal Love is a collection of independent
 Monika After Story submods created by Kyl.
 
-Our goal is to expand the MAS experience
+My goal is to expand the MAS experience
 through new features, customization,
 interactions and creative ideas.
 
